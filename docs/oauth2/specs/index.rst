@@ -22,6 +22,7 @@ Specifications
     rfc9728
     multiple-response-types
     form-post
+    cimd
     oidc
     rpinitiated
     backchannel
